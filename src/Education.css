@@ -1,0 +1,93 @@
+/* EDUCATION SECTION */
+.education-section {
+  min-height: 100vh;
+  padding: 120px 0;
+  /* background: radial-gradient(
+    circle at top,
+    #09223c,
+    #020617
+  ); */
+  color: #ffffff;
+}
+
+/* TITLE */
+.education-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.education-desc {
+  text-align: center;
+  color: #9db4cf;
+  margin-bottom: 50px;
+}
+
+/* CARD */
+.education-card {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 22px;
+  padding: 40px;
+  backdrop-filter: blur(16px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.education-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 55px rgba(0, 0, 0, 0.45);
+}
+
+/* DEGREE */
+.degree-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #facc15;
+  margin-bottom: 6px;
+}
+
+/* BRANCH */
+.branch {
+  color: #38bdf8;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+/* INSTITUTE */
+.institute {
+  color: #e5e7eb;
+  margin-bottom: 10px;
+}
+
+/* DURATION */
+.duration {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+  margin-bottom: 20px;
+}
+
+/* SECTION HEADINGS */
+.edu-section h6 {
+  color: #38bdf8;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+/* TEXT */
+.edu-section p {
+  color: #f1f5f9;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .education-title {
+    font-size: 2.2rem;
+  }
+
+  .education-card {
+    text-align: center;
+  }
+}

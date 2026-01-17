@@ -1,0 +1,107 @@
+/* EXPERIENCE SECTION */
+.experience-section {
+  min-height: 100vh;
+  padding: 120px 0;
+  /* background: radial-gradient(
+    circle at top,
+    #09223c,
+    #020617
+  ); */
+  color: #ffffff;
+}
+
+/* TITLE */
+.experience-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.experience-desc {
+  text-align: center;
+  color: #9db4cf;
+  margin-bottom: 50px;
+}
+
+/* EXPERIENCE CARD */
+.experience-card {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 22px;
+  padding: 34px;
+  height: 100%;
+  backdrop-filter: blur(16px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 55px rgba(0, 0, 0, 0.45);
+}
+
+/* ROLE TITLE */
+.role-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #facc15;
+  margin-bottom: 6px;
+}
+
+/* ORGANIZATION */
+.org-name {
+  color: #38bdf8;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+/* DURATION */
+.duration {
+  display: inline-block;
+  font-size: 0.9rem;
+  color: #e5e7eb;
+  margin-bottom: 16px;
+}
+
+/* DESCRIPTION */
+.role-desc {
+  color: #f1f5f9;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* CERTIFICATE LINK */
+.certificate-btn {
+  color: #38bdf8;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.certificate-btn:hover {
+  text-decoration: underline;
+  color: #7dd3fc;
+}
+
+/* ONGOING BADGE */
+.ongoing-badge {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 6px 16px;
+  border-radius: 999px;
+  
+  color: #22c55e;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .experience-title {
+    font-size: 2.2rem;
+  }
+
+  .experience-card {
+    text-align: center;
+  }
+}
