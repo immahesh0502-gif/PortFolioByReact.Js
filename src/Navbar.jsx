@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import "./Navbar.css";
 
 
-const sections = ["about", "skills", "projects", "experience", "contact"];
+const sections = ["about", "skills", "projects", "experience","education", "contact"];
 
 const Navbar = () => {
   const [active, setActive] = useState("about");
